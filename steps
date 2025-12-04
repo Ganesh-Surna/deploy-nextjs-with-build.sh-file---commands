@@ -1,0 +1,47 @@
+Pre-requisite: In main branch --> In apiConfig.dev.js:
+❌❌❌ export const API_BASE_URL = 'http://localhost:3000/api' (⭐It should be when running locally using - npm run dev)
+✅✅✅ export const API_BASE_URL = 'https://willyard-larue-acquiescingly.ngrok-free.dev/api' (⭐It should be while deploying)
+
+Open WSL & run:
+
+    1. cd /mnt/c/GurukulamHub/gurukulamhub
+    2. chmod +x build.sh
+    3. ./build.sh
+
+If the above commands result below error, then do follow below: ( can’t execute: required file not found)
+
+    1. sudo  apt update
+    2. sudo apt install dos2unix
+    3. dos2unix build.sh
+    4. chmod +x build.sh
+    5. ./build.sh
+
+
+By the above commands, the app will get deploy. 
+Then to deploy our app to online run to access:
+
+	1. ngrok http 3000
+
+
+
+
+
+
+
+
+✅ What does PM2 do in deployments?
+
+PM2 is a production process manager for Node.js.
+It keeps your app alive, running, monitored, and automatically restarted even if it crashes.
+
+
+✅ What does ngrok do?
+
+ngrok creates a secure, temporary public URL for your local machine(localhost).
+It exposes your local server to the internet.
+
+In short:
+
+ngrok = local server → accessible globally via a public URL
+
+http://localhost:3000  →  https://random-subdomain.ngrok.io
